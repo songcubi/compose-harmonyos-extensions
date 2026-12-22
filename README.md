@@ -1,6 +1,6 @@
 # Compose HarmonyOS Extensions
 
-Compose Multiplatform extensions providing HarmonyOS-specific capabilities and cross-platform utilities.
+Compose Multiplatform extensions providing HarmonyOS-specif
 
 ## 📦 Modules
 
